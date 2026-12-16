@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1640" height="1058" viewBox="0 0 1640 1058" font-family="Microsoft YaHei, sans-serif" stroke-linejoin="round" stroke-linecap="round"><rect width="100%" height="100%" fill="white"/>
+<text x="44" y="69" font-size="46" fill="#112F44" text-anchor="start" font-weight="700">V04D 主板端子定位与天空星接线</text>
+<text x="1575" y="65" font-size="25" fill="#00786E" text-anchor="end" font-weight="700">元件面朝上   /   99 × 99 mm</text>
+<rect x="45" y="110" width="858" height="858" fill="#f1f7f5" stroke="#00786E" stroke-width="2"/>
+<text x="131.66649333333334" y="175.66649333333334" font-size="22" fill="#00786E" text-anchor="middle" font-weight="700">J1</text>
+<rect x="103.65316" y="190.66649333333334" width="12" height="12" fill="#AF481D" stroke="#AF481D" stroke-width="2"/>
+<circle cx="153.67982666666666" cy="196.66649333333334" r="5" fill="#FFFFFF" stroke="#00786E" stroke-width="2"/>
+<rect x="240.00002426666668" y="187.66671346666666" width="26" height="18" fill="#bbd3ca" stroke="#bbd3ca" stroke-width="2"/>
+<text x="253.00002426666668" y="183.66671346666666" font-size="16" fill="#647984" text-anchor="middle" font-weight="400">D1</text>
+<rect x="344.00003640000006" y="187.66671346666666" width="26" height="18" fill="#bbd3ca" stroke="#bbd3ca" stroke-width="2"/>
+<text x="357.00003640000006" y="183.66671346666666" font-size="16" fill="#647984" text-anchor="middle" font-weight="400">D2</text>
+<rect x="439.33339920000003" y="187.66671346666666" width="26" height="18" fill="#bbd3ca" stroke="#bbd3ca" stroke-width="2"/>
+<text x="452.33339920000003" y="183.66671346666666" font-size="16" fill="#647984" text-anchor="middle" font-weight="400">C1</text>
+<text x="114.33319466666667" y="305.66623333333337" font-size="22" fill="#00786E" text-anchor="middle" font-weight="700">J2</text>
+<rect x="97.326528" y="320.66623333333337" width="12" height="12" fill="#AF481D" stroke="#AF481D" stroke-width="2"/>
+<circle cx="125.33986133333335" cy="326.66623333333337" r="5" fill="#FFFFFF" stroke="#00786E" stroke-width="2"/>
+<rect x="257.33332293333336" y="317.6666736" width="26" height="18" fill="#bbd3ca" stroke="#bbd3ca" stroke-width="2"/>
+<text x="270.33332293333336" y="313.6666736" font-size="16" fill="#647984" text-anchor="middle" font-weight="400">R3</text>
+<rect x="309.3334390666667" y="317.6666736" width="26" height="18" fill="#bbd3ca" stroke="#bbd3ca" stroke-width="2"/>
+<text x="322.3334390666667" y="313.6666736" font-size="16" fill="#647984" text-anchor="middle" font-weight="400">R4</text>
+<rect x="88.326528" y="423.3326746666666" width="53" height="32" fill="#FAE6DB" stroke="#AF481D" stroke-width="3"/>
+<text x="114.33319466666667" y="411.3326746666666" font-size="22" fill="#00786E" text-anchor="middle" font-weight="700">J3</text>
+<rect x="97.326528" y="433.3326746666666" width="12" height="12" fill="#AF481D" stroke="#AF481D" stroke-width="2"/>
+<circle cx="125.33986133333335" cy="439.3326746666666" r="5" fill="#FFFFFF" stroke="#00786E" stroke-width="2"/>
+<rect x="361.3333350666667" y="317.6666736" width="26" height="18" fill="#bbd3ca" stroke="#bbd3ca" stroke-width="2"/>
+<text x="374.3333350666667" y="313.6666736" font-size="16" fill="#647984" text-anchor="middle" font-weight="400">C3</text>
+<text x="617.0010573333334" y="141.95307333333335" font-size="22" fill="#00786E" text-anchor="middle" font-weight="700">J20</text>
+<rect x="599.9943906666666" y="156.95307333333335" width="12" height="12" fill="#AF481D" stroke="#AF481D" stroke-width="2"/>
+<circle cx="628.007724" cy="162.95307333333335" r="5" fill="#FFFFFF" stroke="#00786E" stroke-width="2"/>
+<circle cx="605.9943906666666" cy="184.96640666666667" r="5" fill="#FFFFFF" stroke="#00786E" stroke-width="2"/>
+<circle cx="628.007724" cy="184.96640666666667" r="5" fill="#FFFFFF" stroke="#00786E" stroke-width="2"/>
+<circle cx="605.9943906666666" cy="206.97974" r="5" fill="#FFFFFF" stroke="#00786E" stroke-width="2"/>
+<circle cx="628.007724" cy="206.97974" r="5" fill="#FFFFFF" stroke="#00786E" stroke-width="2"/>
+<circle cx="605.9943906666666" cy="228.99307333333334" r="5" fill="#FFFFFF" stroke="#00786E" stroke-width="2"/>
+<circle cx="628.007724" cy="228.99307333333334" r="5" fill="#FFFFFF" stroke="#00786E" stroke-width="2"/>
+<circle cx="605.9943906666666" cy="251.00640666666666" r="5" fill="#FFFFFF" stroke="#00786E" stroke-width="2"/>
+<circle cx="628.007724" cy="251.00640666666666" r="5" fill="#FFFFFF" stroke="#00786E" stroke-width="2"/>
+<circle cx="605.9943906666666" cy="273.01974" r="5" fill="#FFFFFF" stroke="#00786E" stroke-width="2"/>
+<circle cx="628.007724" cy="273.01974" r="5" fill="#FFFFFF" stroke="#00786E" stroke-width="2"/>
+<circle cx="605.9943906666666" cy="295.0330733333334" r="5" fill="#FFFFFF" stroke="#00786E" stroke-width="2"/>
+<circle cx="605.9943906666666" cy="295.0330733333334" r="9" fill="#FFFFFF" stroke="#2D628F" stroke-width="2"/>
+<text x="587.9943906666666" y="302.0330733333334" font-size="20" fill="#2D628F" text-anchor="end" font-weight="700">13</text>
+<circle cx="628.007724" cy="295.0330733333334" r="5" fill="#FFFFFF" stroke="#00786E" stroke-width="2"/>
+<circle cx="605.9943906666666" cy="317.0464066666667" r="5" fill="#FFFFFF" stroke="#00786E" stroke-width="2"/>
+<circle cx="628.007724" cy="317.0464066666667" r="5" fill="#FFFFFF" stroke="#00786E" stroke-width="2"/>
+<text x="781.6673946666667" y="141.95307333333335" font-size="22" fill="#00786E" text-anchor="middle" font-weight="700">J21</text>
+<rect x="764.6607280000001" y="156.95307333333335" width="12" height="12" fill="#AF481D" stroke="#AF481D" stroke-width="2"/>
+<circle cx="792.6740613333335" cy="162.95307333333335" r="5" fill="#FFFFFF" stroke="#00786E" stroke-width="2"/>
+<circle cx="770.6607280000001" cy="184.96640666666667" r="5" fill="#FFFFFF" stroke="#00786E" stroke-width="2"/>
+<circle cx="792.6740613333335" cy="184.96640666666667" r="5" fill="#FFFFFF" stroke="#00786E" stroke-width="2"/>
+<circle cx="770.6607280000001" cy="206.97974" r="5" fill="#FFFFFF" stroke="#00786E" stroke-width="2"/>
+<circle cx="792.6740613333335" cy="206.97974" r="5" fill="#FFFFFF" stroke="#00786E" stroke-width="2"/>
+<circle cx="770.6607280000001" cy="228.99307333333334" r="5" fill="#FFFFFF" stroke="#00786E" stroke-width="2"/>
+<circle cx="792.6740613333335" cy="228.99307333333334" r="5" fill="#FFFFFF" stroke="#00786E" stroke-width="2"/>
+<circle cx="792.6740613333335" cy="228.99307333333334" r="9" fill="#FFFFFF" stroke="#AF481D" stroke-width="2"/>
+<text x="810.6740613333335" y="235.99307333333334" font-size="20" fill="#AF481D" text-anchor="start" font-weight="700">8</text>
+<circle cx="770.6607280000001" cy="251.00640666666666" r="5" fill="#FFFFFF" stroke="#00786E" stroke-width="2"/>
+<circle cx="792.6740613333335" cy="251.00640666666666" r="5" fill="#FFFFFF" stroke="#00786E" stroke-width="2"/>
+<circle cx="770.6607280000001" cy="273.01974" r="5" fill="#FFFFFF" stroke="#00786E" stroke-width="2"/>
+<circle cx="792.6740613333335" cy="273.01974" r="5" fill="#FFFFFF" stroke="#00786E" stroke-width="2"/>
+<circle cx="770.6607280000001" cy="295.0330733333334" r="5" fill="#FFFFFF" stroke="#00786E" stroke-width="2"/>
+<circle cx="792.6740613333335" cy="295.0330733333334" r="5" fill="#FFFFFF" stroke="#00786E" stroke-width="2"/>
+<circle cx="770.6607280000001" cy="317.0464066666667" r="5" fill="#FFFFFF" stroke="#00786E" stroke-width="2"/>
+<circle cx="792.6740613333335" cy="317.0464066666667" r="5" fill="#FFFFFF" stroke="#00786E" stroke-width="2"/>
+<rect x="153.3333108" y="725.0000728000001" width="26" height="18" fill="#bbd3ca" stroke="#bbd3ca" stroke-width="2"/>
+<text x="166.3333108" y="721.0000728000001" font-size="16" fill="#647984" text-anchor="middle" font-weight="400">U1</text>
+<text x="166.33309066666664" y="895.0005893333333" font-size="22" fill="#00786E" text-anchor="middle" font-weight="700">J4</text>
+<rect x="138.3197573333333" y="910.0005893333333" width="12" height="12" fill="#AF481D" stroke="#AF481D" stroke-width="2"/>
+<circle cx="188.34642399999998" cy="916.0005893333333" r="5" fill="#FFFFFF" stroke="#00786E" stroke-width="2"/>
+<rect x="352.66668573333334" y="725.0000728000001" width="26" height="18" fill="#bbd3ca" stroke="#bbd3ca" stroke-width="2"/>
+<text x="365.66668573333334" y="721.0000728000001" font-size="16" fill="#647984" text-anchor="middle" font-weight="400">U2</text>
+<text x="365.6660253333333" y="895.0005893333333" font-size="22" fill="#00786E" text-anchor="middle" font-weight="700">J5</text>
+<rect x="337.652692" y="910.0005893333333" width="12" height="12" fill="#AF481D" stroke="#AF481D" stroke-width="2"/>
+<circle cx="387.6793586666667" cy="916.0005893333333" r="5" fill="#FFFFFF" stroke="#00786E" stroke-width="2"/>
+<rect x="552.0000606666666" y="725.0000728000001" width="26" height="18" fill="#bbd3ca" stroke="#bbd3ca" stroke-width="2"/>
+<text x="565.0000606666666" y="721.0000728000001" font-size="16" fill="#647984" text-anchor="middle" font-weight="400">U3</text>
+<text x="564.99896" y="895.0005893333333" font-size="22" fill="#00786E" text-anchor="middle" font-weight="700">J6</text>
+<rect x="536.9856266666667" y="910.0005893333333" width="12" height="12" fill="#AF481D" stroke="#AF481D" stroke-width="2"/>
+<circle cx="587.0122933333333" cy="916.0005893333333" r="5" fill="#FFFFFF" stroke="#00786E" stroke-width="2"/>
+<rect x="751.3334355999999" y="725.0000728000001" width="26" height="18" fill="#bbd3ca" stroke="#bbd3ca" stroke-width="2"/>
+<text x="764.3334355999999" y="721.0000728000001" font-size="16" fill="#647984" text-anchor="middle" font-weight="400">U4</text>
+<text x="764.334096" y="895.0005893333333" font-size="22" fill="#00786E" text-anchor="middle" font-weight="700">J7</text>
+<rect x="736.3207626666667" y="910.0005893333333" width="12" height="12" fill="#AF481D" stroke="#AF481D" stroke-width="2"/>
+<circle cx="786.3474293333334" cy="916.0005893333333" r="5" fill="#FFFFFF" stroke="#00786E" stroke-width="2"/>
+<text x="504.3324146666667" y="366.3327786666667" font-size="22" fill="#00786E" text-anchor="middle" font-weight="700">J30</text>
+<rect x="476.3190813333334" y="381.3327786666667" width="12" height="12" fill="#AF481D" stroke="#AF481D" stroke-width="2"/>
+<circle cx="504.3324146666667" cy="387.3327786666667" r="5" fill="#FFFFFF" stroke="#00786E" stroke-width="2"/>
+<circle cx="526.345748" cy="387.3327786666667" r="5" fill="#FFFFFF" stroke="#00786E" stroke-width="2"/>
+<text x="608.3329404444445" y="366.3327786666667" font-size="22" fill="#00786E" text-anchor="middle" font-weight="700">J31</text>
+<rect x="580.3210746666667" y="381.3327786666667" width="12" height="12" fill="#AF481D" stroke="#AF481D" stroke-width="2"/>
+<circle cx="608.3322066666667" cy="387.3327786666667" r="5" fill="#FFFFFF" stroke="#00786E" stroke-width="2"/>
+<circle cx="630.34554" cy="387.3327786666667" r="5" fill="#FFFFFF" stroke="#00786E" stroke-width="2"/>
+<text x="712.3341999999999" y="366.3327786666667" font-size="22" fill="#00786E" text-anchor="middle" font-weight="700">J32</text>
+<rect x="684.3208666666666" y="381.3327786666667" width="12" height="12" fill="#AF481D" stroke="#AF481D" stroke-width="2"/>
+<circle cx="712.3342" cy="387.3327786666667" r="5" fill="#FFFFFF" stroke="#00786E" stroke-width="2"/>
+<circle cx="734.3475333333332" cy="387.3327786666667" r="5" fill="#FFFFFF" stroke="#00786E" stroke-width="2"/>
+<text x="816.3339920000002" y="366.3327786666667" font-size="22" fill="#647984" text-anchor="middle" font-weight="700">J33</text>
+<rect x="788.3206586666668" y="381.3327786666667" width="12" height="12" fill="#AF481D" stroke="#AF481D" stroke-width="2"/>
+<circle cx="816.3339920000002" cy="387.3327786666667" r="5" fill="#FFFFFF" stroke="#00786E" stroke-width="2"/>
+<circle cx="838.3473253333334" cy="387.3327786666667" r="5" fill="#FFFFFF" stroke="#00786E" stroke-width="2"/>
+<text x="504.33241466666664" y="487.6658693333334" font-size="22" fill="#00786E" text-anchor="middle" font-weight="700">J40</text>
+<rect x="487.325748" y="502.6658693333334" width="12" height="12" fill="#AF481D" stroke="#AF481D" stroke-width="2"/>
+<circle cx="515.3390813333333" cy="508.6658693333334" r="5" fill="#FFFFFF" stroke="#00786E" stroke-width="2"/>
+<text x="608.3333073333333" y="487.6658693333334" font-size="22" fill="#00786E" text-anchor="middle" font-weight="700">J41</text>
+<rect x="591.3277413333333" y="502.6658693333334" width="12" height="12" fill="#AF481D" stroke="#AF481D" stroke-width="2"/>
+<circle cx="619.3388733333334" cy="508.6658693333334" r="5" fill="#FFFFFF" stroke="#00786E" stroke-width="2"/>
+<text x="712.3342" y="487.6658693333334" font-size="22" fill="#00786E" text-anchor="middle" font-weight="700">J42</text>
+<rect x="695.3275333333333" y="502.6658693333334" width="12" height="12" fill="#AF481D" stroke="#AF481D" stroke-width="2"/>
+<circle cx="723.3408666666666" cy="508.6658693333334" r="5" fill="#FFFFFF" stroke="#00786E" stroke-width="2"/>
+<text x="816.3339920000001" y="487.6658693333334" font-size="22" fill="#00786E" text-anchor="middle" font-weight="700">J43</text>
+<rect x="799.3273253333334" y="502.6658693333334" width="12" height="12" fill="#AF481D" stroke="#AF481D" stroke-width="2"/>
+<circle cx="827.3406586666667" cy="508.6658693333334" r="5" fill="#FFFFFF" stroke="#00786E" stroke-width="2"/>
+<circle cx="70.999948" cy="135.999948" r="12" fill="#FFFFFF" stroke="#00786E" stroke-width="2"/>
+<circle cx="877.0005373333335" cy="135.999948" r="12" fill="#FFFFFF" stroke="#00786E" stroke-width="2"/>
+<circle cx="70.999948" cy="942.0005373333335" r="12" fill="#FFFFFF" stroke="#00786E" stroke-width="2"/>
+<circle cx="877.0005373333335" cy="942.0005373333335" r="12" fill="#FFFFFF" stroke="#00786E" stroke-width="2"/>
+<text x="957" y="146" font-size="30" fill="#112F44" text-anchor="start" font-weight="700">J1 / J2     分路供电</text>
+<text x="957" y="193" font-size="25" fill="#112F44" text-anchor="start" font-weight="400">J1 接 12 V 功率电源，J2 接 3.30 V。</text>
+<text x="957" y="232" font-size="25" fill="#112F44" text-anchor="start" font-weight="400">两组 1 脚为正极，2 脚为公共地。</text>
+<text x="957" y="292" font-size="30" fill="#AF481D" text-anchor="start" font-weight="700">J3     两针短接帽</text>
+<text x="957" y="339" font-size="25" fill="#112F44" text-anchor="start" font-weight="400">实物用短接帽连接 1、2 脚。</text>
+<text x="957" y="378" font-size="25" fill="#112F44" text-anchor="start" font-weight="400">PE7 经 J20.13 控制使能。</text>
+<text x="957" y="438" font-size="30" fill="#112F44" text-anchor="start" font-weight="700">J20 / J21     主控排针</text>
+<text x="957" y="485" font-size="25" fill="#112F44" text-anchor="start" font-weight="400">J20.13 接 PE7（E07），J21.8 留空。</text>
+<text x="957" y="524" font-size="25" fill="#112F44" text-anchor="start" font-weight="400">两组排针的 14 脚接地，15、16 脚留空。</text>
+<text x="957" y="584" font-size="30" fill="#112F44" text-anchor="start" font-weight="700">J30～J33     位置反馈与预留口</text>
+<text x="957" y="631" font-size="25" fill="#112F44" text-anchor="start" font-weight="400">前三组接 X、Y、Z 霍尔，J33 留空。</text>
+<text x="957" y="670" font-size="25" fill="#112F44" text-anchor="start" font-weight="400">板载 KEY 接 PA0，无需另接按键。</text>
+<text x="957" y="730" font-size="30" fill="#112F44" text-anchor="start" font-weight="700">J40～J43     测温探头</text>
+<text x="957" y="777" font-size="25" fill="#112F44" text-anchor="start" font-weight="400">四只 NTC 与线圈顺序一致。</text>
+<text x="957" y="816" font-size="25" fill="#112F44" text-anchor="start" font-weight="400">每组 1 脚为信号，2 脚接地。</text>
+<text x="957" y="876" font-size="30" fill="#112F44" text-anchor="start" font-weight="700">J4～J7     线圈输出</text>
+<text x="957" y="923" font-size="25" fill="#112F44" text-anchor="start" font-weight="400">从左至右依次接四只线圈。</text>
+<text x="957" y="962" font-size="25" fill="#112F44" text-anchor="start" font-weight="400">每只线圈接各自的两端，绕组不共地。</text>
+<text x="48" y="1023" font-size="24" fill="#112F44" text-anchor="start" font-weight="400">棕色方块为各端子的 1 脚。J20、J21 左列为奇数脚，右列为偶数脚。J3 短接时，关闭驱动后 J1 仍带电。</text>
+</svg>

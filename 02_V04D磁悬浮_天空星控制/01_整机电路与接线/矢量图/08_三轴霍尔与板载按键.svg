@@ -1,0 +1,182 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" font-family="Microsoft YaHei, sans-serif" stroke-linejoin="round" stroke-linecap="round"><rect width="100%" height="100%" fill="white"/>
+<text x="60" y="74" font-size="49" fill="#112F44" text-anchor="start" font-weight="700">三轴霍尔与板载按键</text>
+<text x="1537" y="69" font-size="23" fill="#00786E" text-anchor="end" font-weight="700">V04D   /   08</text>
+<text x="62" y="129" font-size="26" fill="#647984" text-anchor="start" font-weight="400">每只 DRV5055A4 的 1、2 脚就近并联 100 nF。霍尔与插座的信号脚和地脚顺序相反。</text>
+<text x="68" y="246" font-size="33" fill="#112F44" text-anchor="start" font-weight="700">X</text>
+<text x="68" y="292" font-size="21" fill="#647984" text-anchor="start" font-weight="400">上方竖装</text>
+<rect x="208" y="190" width="238" height="120" fill="#EDF6F5" stroke="#00786E" stroke-width="2"/>
+<text x="226" y="238" font-size="23" fill="#112F44" text-anchor="start" font-weight="700">DRV5055</text>
+<text x="226" y="277" font-size="22" fill="#112F44" text-anchor="start" font-weight="400">A4 LPG</text>
+<text x="430" y="218" font-size="20" fill="#112F44" text-anchor="end" font-weight="400">1  VCC</text>
+<polyline points="446.000,211.000 680.000,211.000" fill="none" stroke="#00786E" stroke-width="3"/>
+<circle cx="680" cy="211" r="5" fill="#FFFFFF" stroke="#00786E" stroke-width="2"/>
+<text x="749" y="203" font-size="19" fill="#00786E" text-anchor="end" font-weight="700">J30.1</text>
+<polyline points="680.000,211.000 826.000,211.000" fill="none" stroke="#00786E" stroke-width="3"/>
+<text x="430" y="257" font-size="20" fill="#112F44" text-anchor="end" font-weight="400">2  GND</text>
+<polyline points="446.000,250.000 680.000,250.000" fill="none" stroke="#647984" stroke-width="3"/>
+<circle cx="680" cy="250" r="5" fill="#FFFFFF" stroke="#647984" stroke-width="2"/>
+<text x="749" y="242" font-size="19" fill="#647984" text-anchor="end" font-weight="700">J30.3</text>
+<polyline points="680.000,250.000 826.000,250.000" fill="none" stroke="#647984" stroke-width="3"/>
+<text x="430" y="296" font-size="20" fill="#112F44" text-anchor="end" font-weight="400">3  OUT</text>
+<polyline points="446.000,289.000 680.000,289.000" fill="none" stroke="#2D628F" stroke-width="3"/>
+<circle cx="680" cy="289" r="5" fill="#FFFFFF" stroke="#2D628F" stroke-width="2"/>
+<text x="749" y="281" font-size="19" fill="#2D628F" text-anchor="end" font-weight="700">J30.2</text>
+<polyline points="680.000,289.000 826.000,289.000" fill="none" stroke="#2D628F" stroke-width="3"/>
+<circle cx="491" cy="211" r="5" fill="#00786E" stroke="#00786E" stroke-width="2"/>
+<circle cx="491" cy="250" r="5" fill="#00786E" stroke="#00786E" stroke-width="2"/>
+<polyline points="491.000,211.000 491.000,224.500" fill="none" stroke="#00786E" stroke-width="3"/>
+<polyline points="491.000,236.500 491.000,250.000" fill="none" stroke="#00786E" stroke-width="3"/>
+<polyline points="474.000,224.500 508.000,224.500" fill="none" stroke="#112F44" stroke-width="3"/>
+<polyline points="474.000,236.500 508.000,236.500" fill="none" stroke="#112F44" stroke-width="3"/>
+<text x="518" y="237.5" font-size="22" fill="#112F44" text-anchor="start" font-weight="400">100 nF</text>
+<text x="840" y="218" font-size="21" fill="#00786E" text-anchor="start" font-weight="700">3V3</text>
+<polyline points="826.000,250.000 826.000,261.000" fill="none" stroke="#647984" stroke-width="3"/>
+<polyline points="811.000,261.000 841.000,261.000" fill="none" stroke="#647984" stroke-width="2.5"/>
+<polyline points="816.000,267.000 836.000,267.000" fill="none" stroke="#647984" stroke-width="2.5"/>
+<polyline points="821.000,273.000 831.000,273.000" fill="none" stroke="#647984" stroke-width="2.5"/>
+<polyline points="826.000,289.000 948.000,289.000" fill="none" stroke="#00786E" stroke-width="3"/>
+<rect x="948.0" y="279" width="66" height="20" fill="#FFFFFF" stroke="#112F44" stroke-width="2"/>
+<polyline points="1014.000,289.000 1136.000,289.000" fill="none" stroke="#00786E" stroke-width="3"/>
+<text x="981.0" y="267" font-size="22" fill="#112F44" text-anchor="middle" font-weight="400">R50  1 kΩ</text>
+<polyline points="1136.000,289.000 1528.000,289.000" fill="none" stroke="#2D628F" stroke-width="3"/>
+<circle cx="1198" cy="289" r="5" fill="#2D628F" stroke="#2D628F" stroke-width="2"/>
+<polyline points="1198.000,289.000 1198.000,303.000" fill="none" stroke="#00786E" stroke-width="3"/>
+<polyline points="1198.000,315.000 1198.000,329.000" fill="none" stroke="#00786E" stroke-width="3"/>
+<polyline points="1181.000,303.000 1215.000,303.000" fill="none" stroke="#112F44" stroke-width="3"/>
+<polyline points="1181.000,315.000 1215.000,315.000" fill="none" stroke="#112F44" stroke-width="3"/>
+<text x="1221" y="316.0" font-size="22" fill="#112F44" text-anchor="start" font-weight="400">C50  10 nF</text>
+<polyline points="1198.000,329.000 1198.000,340.000" fill="none" stroke="#647984" stroke-width="3"/>
+<polyline points="1183.000,340.000 1213.000,340.000" fill="none" stroke="#647984" stroke-width="2.5"/>
+<polyline points="1188.000,346.000 1208.000,346.000" fill="none" stroke="#647984" stroke-width="2.5"/>
+<polyline points="1193.000,352.000 1203.000,352.000" fill="none" stroke="#647984" stroke-width="2.5"/>
+<text x="1528" y="270" font-size="23" fill="#2D628F" text-anchor="end" font-weight="700">J21.5   PA1</text>
+<circle cx="1528" cy="289" r="5" fill="#FFFFFF" stroke="#2D628F" stroke-width="2"/>
+<text x="68" y="389" font-size="33" fill="#112F44" text-anchor="start" font-weight="700">Y</text>
+<text x="68" y="435" font-size="21" fill="#647984" text-anchor="start" font-weight="400">右侧竖装</text>
+<rect x="208" y="333" width="238" height="120" fill="#EDF6F5" stroke="#00786E" stroke-width="2"/>
+<text x="226" y="381" font-size="23" fill="#112F44" text-anchor="start" font-weight="700">DRV5055</text>
+<text x="226" y="420" font-size="22" fill="#112F44" text-anchor="start" font-weight="400">A4 LPG</text>
+<text x="430" y="361" font-size="20" fill="#112F44" text-anchor="end" font-weight="400">1  VCC</text>
+<polyline points="446.000,354.000 680.000,354.000" fill="none" stroke="#00786E" stroke-width="3"/>
+<circle cx="680" cy="354" r="5" fill="#FFFFFF" stroke="#00786E" stroke-width="2"/>
+<text x="749" y="346" font-size="19" fill="#00786E" text-anchor="end" font-weight="700">J31.1</text>
+<polyline points="680.000,354.000 826.000,354.000" fill="none" stroke="#00786E" stroke-width="3"/>
+<text x="430" y="400" font-size="20" fill="#112F44" text-anchor="end" font-weight="400">2  GND</text>
+<polyline points="446.000,393.000 680.000,393.000" fill="none" stroke="#647984" stroke-width="3"/>
+<circle cx="680" cy="393" r="5" fill="#FFFFFF" stroke="#647984" stroke-width="2"/>
+<text x="749" y="385" font-size="19" fill="#647984" text-anchor="end" font-weight="700">J31.3</text>
+<polyline points="680.000,393.000 826.000,393.000" fill="none" stroke="#647984" stroke-width="3"/>
+<text x="430" y="439" font-size="20" fill="#112F44" text-anchor="end" font-weight="400">3  OUT</text>
+<polyline points="446.000,432.000 680.000,432.000" fill="none" stroke="#2D628F" stroke-width="3"/>
+<circle cx="680" cy="432" r="5" fill="#FFFFFF" stroke="#2D628F" stroke-width="2"/>
+<text x="749" y="424" font-size="19" fill="#2D628F" text-anchor="end" font-weight="700">J31.2</text>
+<polyline points="680.000,432.000 826.000,432.000" fill="none" stroke="#2D628F" stroke-width="3"/>
+<circle cx="491" cy="354" r="5" fill="#00786E" stroke="#00786E" stroke-width="2"/>
+<circle cx="491" cy="393" r="5" fill="#00786E" stroke="#00786E" stroke-width="2"/>
+<polyline points="491.000,354.000 491.000,367.500" fill="none" stroke="#00786E" stroke-width="3"/>
+<polyline points="491.000,379.500 491.000,393.000" fill="none" stroke="#00786E" stroke-width="3"/>
+<polyline points="474.000,367.500 508.000,367.500" fill="none" stroke="#112F44" stroke-width="3"/>
+<polyline points="474.000,379.500 508.000,379.500" fill="none" stroke="#112F44" stroke-width="3"/>
+<text x="518" y="380.5" font-size="22" fill="#112F44" text-anchor="start" font-weight="400">100 nF</text>
+<text x="840" y="361" font-size="21" fill="#00786E" text-anchor="start" font-weight="700">3V3</text>
+<polyline points="826.000,393.000 826.000,404.000" fill="none" stroke="#647984" stroke-width="3"/>
+<polyline points="811.000,404.000 841.000,404.000" fill="none" stroke="#647984" stroke-width="2.5"/>
+<polyline points="816.000,410.000 836.000,410.000" fill="none" stroke="#647984" stroke-width="2.5"/>
+<polyline points="821.000,416.000 831.000,416.000" fill="none" stroke="#647984" stroke-width="2.5"/>
+<polyline points="826.000,432.000 948.000,432.000" fill="none" stroke="#00786E" stroke-width="3"/>
+<rect x="948.0" y="422" width="66" height="20" fill="#FFFFFF" stroke="#112F44" stroke-width="2"/>
+<polyline points="1014.000,432.000 1136.000,432.000" fill="none" stroke="#00786E" stroke-width="3"/>
+<text x="981.0" y="410" font-size="22" fill="#112F44" text-anchor="middle" font-weight="400">R51  1 kΩ</text>
+<polyline points="1136.000,432.000 1528.000,432.000" fill="none" stroke="#2D628F" stroke-width="3"/>
+<circle cx="1198" cy="432" r="5" fill="#2D628F" stroke="#2D628F" stroke-width="2"/>
+<polyline points="1198.000,432.000 1198.000,446.000" fill="none" stroke="#00786E" stroke-width="3"/>
+<polyline points="1198.000,458.000 1198.000,472.000" fill="none" stroke="#00786E" stroke-width="3"/>
+<polyline points="1181.000,446.000 1215.000,446.000" fill="none" stroke="#112F44" stroke-width="3"/>
+<polyline points="1181.000,458.000 1215.000,458.000" fill="none" stroke="#112F44" stroke-width="3"/>
+<text x="1221" y="459.0" font-size="22" fill="#112F44" text-anchor="start" font-weight="400">C51  10 nF</text>
+<polyline points="1198.000,472.000 1198.000,483.000" fill="none" stroke="#647984" stroke-width="3"/>
+<polyline points="1183.000,483.000 1213.000,483.000" fill="none" stroke="#647984" stroke-width="2.5"/>
+<polyline points="1188.000,489.000 1208.000,489.000" fill="none" stroke="#647984" stroke-width="2.5"/>
+<polyline points="1193.000,495.000 1203.000,495.000" fill="none" stroke="#647984" stroke-width="2.5"/>
+<text x="1528" y="413" font-size="23" fill="#2D628F" text-anchor="end" font-weight="700">J21.6   PA2</text>
+<circle cx="1528" cy="432" r="5" fill="#FFFFFF" stroke="#2D628F" stroke-width="2"/>
+<text x="68" y="532" font-size="33" fill="#112F44" text-anchor="start" font-weight="700">Z</text>
+<text x="68" y="578" font-size="21" fill="#647984" text-anchor="start" font-weight="400">中央平放</text>
+<rect x="208" y="476" width="238" height="120" fill="#EDF6F5" stroke="#00786E" stroke-width="2"/>
+<text x="226" y="524" font-size="23" fill="#112F44" text-anchor="start" font-weight="700">DRV5055</text>
+<text x="226" y="563" font-size="22" fill="#112F44" text-anchor="start" font-weight="400">A4 LPG</text>
+<text x="430" y="504" font-size="20" fill="#112F44" text-anchor="end" font-weight="400">1  VCC</text>
+<polyline points="446.000,497.000 680.000,497.000" fill="none" stroke="#00786E" stroke-width="3"/>
+<circle cx="680" cy="497" r="5" fill="#FFFFFF" stroke="#00786E" stroke-width="2"/>
+<text x="749" y="489" font-size="19" fill="#00786E" text-anchor="end" font-weight="700">J32.1</text>
+<polyline points="680.000,497.000 826.000,497.000" fill="none" stroke="#00786E" stroke-width="3"/>
+<text x="430" y="543" font-size="20" fill="#112F44" text-anchor="end" font-weight="400">2  GND</text>
+<polyline points="446.000,536.000 680.000,536.000" fill="none" stroke="#647984" stroke-width="3"/>
+<circle cx="680" cy="536" r="5" fill="#FFFFFF" stroke="#647984" stroke-width="2"/>
+<text x="749" y="528" font-size="19" fill="#647984" text-anchor="end" font-weight="700">J32.3</text>
+<polyline points="680.000,536.000 826.000,536.000" fill="none" stroke="#647984" stroke-width="3"/>
+<text x="430" y="582" font-size="20" fill="#112F44" text-anchor="end" font-weight="400">3  OUT</text>
+<polyline points="446.000,575.000 680.000,575.000" fill="none" stroke="#2D628F" stroke-width="3"/>
+<circle cx="680" cy="575" r="5" fill="#FFFFFF" stroke="#2D628F" stroke-width="2"/>
+<text x="749" y="567" font-size="19" fill="#2D628F" text-anchor="end" font-weight="700">J32.2</text>
+<polyline points="680.000,575.000 826.000,575.000" fill="none" stroke="#2D628F" stroke-width="3"/>
+<circle cx="491" cy="497" r="5" fill="#00786E" stroke="#00786E" stroke-width="2"/>
+<circle cx="491" cy="536" r="5" fill="#00786E" stroke="#00786E" stroke-width="2"/>
+<polyline points="491.000,497.000 491.000,510.500" fill="none" stroke="#00786E" stroke-width="3"/>
+<polyline points="491.000,522.500 491.000,536.000" fill="none" stroke="#00786E" stroke-width="3"/>
+<polyline points="474.000,510.500 508.000,510.500" fill="none" stroke="#112F44" stroke-width="3"/>
+<polyline points="474.000,522.500 508.000,522.500" fill="none" stroke="#112F44" stroke-width="3"/>
+<text x="518" y="523.5" font-size="22" fill="#112F44" text-anchor="start" font-weight="400">100 nF</text>
+<text x="840" y="504" font-size="21" fill="#00786E" text-anchor="start" font-weight="700">3V3</text>
+<polyline points="826.000,536.000 826.000,547.000" fill="none" stroke="#647984" stroke-width="3"/>
+<polyline points="811.000,547.000 841.000,547.000" fill="none" stroke="#647984" stroke-width="2.5"/>
+<polyline points="816.000,553.000 836.000,553.000" fill="none" stroke="#647984" stroke-width="2.5"/>
+<polyline points="821.000,559.000 831.000,559.000" fill="none" stroke="#647984" stroke-width="2.5"/>
+<polyline points="826.000,575.000 948.000,575.000" fill="none" stroke="#00786E" stroke-width="3"/>
+<rect x="948.0" y="565" width="66" height="20" fill="#FFFFFF" stroke="#112F44" stroke-width="2"/>
+<polyline points="1014.000,575.000 1136.000,575.000" fill="none" stroke="#00786E" stroke-width="3"/>
+<text x="981.0" y="553" font-size="22" fill="#112F44" text-anchor="middle" font-weight="400">R52  1 kΩ</text>
+<polyline points="1136.000,575.000 1528.000,575.000" fill="none" stroke="#2D628F" stroke-width="3"/>
+<circle cx="1198" cy="575" r="5" fill="#2D628F" stroke="#2D628F" stroke-width="2"/>
+<polyline points="1198.000,575.000 1198.000,589.000" fill="none" stroke="#00786E" stroke-width="3"/>
+<polyline points="1198.000,601.000 1198.000,615.000" fill="none" stroke="#00786E" stroke-width="3"/>
+<polyline points="1181.000,589.000 1215.000,589.000" fill="none" stroke="#112F44" stroke-width="3"/>
+<polyline points="1181.000,601.000 1215.000,601.000" fill="none" stroke="#112F44" stroke-width="3"/>
+<text x="1221" y="602.0" font-size="22" fill="#112F44" text-anchor="start" font-weight="400">C52  10 nF</text>
+<polyline points="1198.000,615.000 1198.000,626.000" fill="none" stroke="#647984" stroke-width="3"/>
+<polyline points="1183.000,626.000 1213.000,626.000" fill="none" stroke="#647984" stroke-width="2.5"/>
+<polyline points="1188.000,632.000 1208.000,632.000" fill="none" stroke="#647984" stroke-width="2.5"/>
+<polyline points="1193.000,638.000 1203.000,638.000" fill="none" stroke="#647984" stroke-width="2.5"/>
+<text x="1528" y="556" font-size="23" fill="#2D628F" text-anchor="end" font-weight="700">J21.7   PA3</text>
+<circle cx="1528" cy="575" r="5" fill="#FFFFFF" stroke="#2D628F" stroke-width="2"/>
+<rect x="68" y="654" width="704" height="128" fill="#EDF6F5" stroke="#00786E" stroke-width="2"/>
+<text x="88" y="689" font-size="25" fill="#112F44" text-anchor="start" font-weight="700">天空星板载按键</text>
+<text x="88" y="744" font-size="25" fill="#00786E" text-anchor="start" font-weight="700">KEY</text>
+<polyline points="165.000,735.000 234.000,735.000" fill="none" stroke="#00786E" stroke-width="3"/>
+<circle cx="165" cy="735" r="5" fill="#FFFFFF" stroke="#00786E" stroke-width="2"/>
+<circle cx="234" cy="735" r="5" fill="#FFFFFF" stroke="#00786E" stroke-width="2"/>
+<text x="250" y="744" font-size="24" fill="#2D628F" text-anchor="start" font-weight="700">PA0</text>
+<text x="359" y="690" font-size="23" fill="#112F44" text-anchor="start" font-weight="400">按下为高电平，松开为低电平</text>
+<text x="359" y="740" font-size="23" fill="#112F44" text-anchor="start" font-weight="400">在主控板内连接，无需外接线</text>
+<text x="836" y="698" font-size="22" fill="#647984" text-anchor="start" font-weight="700">J33.2</text>
+<circle cx="844" cy="729" r="5" fill="#FFFFFF" stroke="#647984" stroke-width="2"/>
+<polyline points="844.000,729.000 985.000,729.000" fill="none" stroke="#00786E" stroke-width="3"/>
+<rect x="985.0" y="719" width="66" height="20" fill="#FFFFFF" stroke="#112F44" stroke-width="2"/>
+<polyline points="1051.000,729.000 1192.000,729.000" fill="none" stroke="#00786E" stroke-width="3"/>
+<text x="1018.0" y="705" font-size="22" fill="#112F44" text-anchor="middle" font-weight="400">R53  1 kΩ</text>
+<polyline points="1192.000,729.000 1528.000,729.000" fill="none" stroke="#647984" stroke-width="3"/>
+<circle cx="1528" cy="729" r="5" fill="#FFFFFF" stroke="#647984" stroke-width="2"/>
+<circle cx="1198" cy="729" r="5" fill="#647984" stroke="#647984" stroke-width="2"/>
+<polyline points="1198.000,729.000 1198.000,744.000" fill="none" stroke="#00786E" stroke-width="3"/>
+<polyline points="1198.000,756.000 1198.000,771.000" fill="none" stroke="#00786E" stroke-width="3"/>
+<polyline points="1181.000,744.000 1215.000,744.000" fill="none" stroke="#112F44" stroke-width="3"/>
+<polyline points="1181.000,756.000 1215.000,756.000" fill="none" stroke="#112F44" stroke-width="3"/>
+<text x="1221" y="757.0" font-size="22" fill="#112F44" text-anchor="start" font-weight="400">C53  10 nF</text>
+<polyline points="1198.000,771.000 1198.000,782.000" fill="none" stroke="#647984" stroke-width="3"/>
+<polyline points="1183.000,782.000 1213.000,782.000" fill="none" stroke="#647984" stroke-width="2.5"/>
+<polyline points="1188.000,788.000 1208.000,788.000" fill="none" stroke="#647984" stroke-width="2.5"/>
+<polyline points="1193.000,794.000 1203.000,794.000" fill="none" stroke="#647984" stroke-width="2.5"/>
+<text x="1528" y="704" font-size="22" fill="#647984" text-anchor="end" font-weight="700">J21.8   留空</text>
+<text x="838" y="780" font-size="20" fill="#647984" text-anchor="start" font-weight="400">板内 J33.1 为 3V3，J33.3 为地，外部留空</text>
+<text x="62" y="855" font-size="24" fill="#112F44" text-anchor="start" font-weight="400">PA0 读取操作指令，J32 经 J21.7 接 PA3 反馈高度。预留支路不参与采样。</text>
+</svg>

@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" font-family="Microsoft YaHei, sans-serif" stroke-linejoin="round" stroke-linecap="round"><rect width="100%" height="100%" fill="white"/>
+<text x="60" y="74" font-size="49" fill="#112F44" text-anchor="start" font-weight="700">整机接线与线束分配</text>
+<text x="1537" y="69" font-size="23" fill="#00786E" text-anchor="end" font-weight="700">V04D   /   01</text>
+<text x="62" y="129" font-size="26" fill="#647984" text-anchor="start" font-weight="400">天空星通过 J20 和 J21 连接主板。磁环与浮子只参与磁力作用，四个绕组各有一对独立引线。</text>
+<rect x="491" y="192" width="595" height="581" fill="#EDF6F5" stroke="#00786E" stroke-width="2.5"/>
+<text x="788.5" y="233" font-size="26" fill="#112F44" text-anchor="middle" font-weight="700">V04D    四路独立驱动主板</text>
+<text x="68" y="284" font-size="23" fill="#112F44" text-anchor="start" font-weight="700">12 V 功率源</text>
+<text x="68" y="312" font-size="20" fill="#647984" text-anchor="start" font-weight="400">正 / 负</text>
+<text x="514" y="293" font-size="22" fill="#112F44" text-anchor="start" font-weight="700">J1   VIN12 / GND</text>
+<polyline points="300.000,277.000 491.000,277.000" fill="none" stroke="#AF481D" stroke-width="3"/>
+<circle cx="300" cy="277" r="5" fill="#FFFFFF" stroke="#00786E" stroke-width="2"/>
+<polyline points="300.000,295.000 491.000,295.000" fill="none" stroke="#647984" stroke-width="3"/>
+<circle cx="300" cy="295" r="5" fill="#FFFFFF" stroke="#00786E" stroke-width="2"/>
+<text x="68" y="360" font-size="23" fill="#112F44" text-anchor="start" font-weight="700">3.30 V 稳压源</text>
+<text x="68" y="388" font-size="20" fill="#647984" text-anchor="start" font-weight="400">正 / 负</text>
+<text x="514" y="369" font-size="22" fill="#112F44" text-anchor="start" font-weight="700">J2   3V3 / GND</text>
+<polyline points="300.000,353.000 491.000,353.000" fill="none" stroke="#00786E" stroke-width="3"/>
+<circle cx="300" cy="353" r="5" fill="#FFFFFF" stroke="#00786E" stroke-width="2"/>
+<polyline points="300.000,371.000 491.000,371.000" fill="none" stroke="#647984" stroke-width="3"/>
+<circle cx="300" cy="371" r="5" fill="#FFFFFF" stroke="#00786E" stroke-width="2"/>
+<text x="68" y="442" font-size="24" fill="#AF481D" text-anchor="start" font-weight="700">J3 短接帽</text>
+<circle cx="421" cy="425" r="5" fill="#FFFFFF" stroke="#AF481D" stroke-width="2"/>
+<circle cx="421" cy="448" r="5" fill="#FFFFFF" stroke="#AF481D" stroke-width="2"/>
+<polyline points="491.000,425.000 421.000,425.000 421.000,448.000 491.000,448.000" fill="none" stroke="#AF481D" stroke-width="5"/>
+<text x="514" y="445" font-size="22" fill="#112F44" text-anchor="start" font-weight="700">J3   1 与 2 短接</text>
+<rect x="68" y="490" width="269" height="188" fill="#EDF6F5" stroke="#00786E" stroke-width="2.5"/>
+<text x="202.5" y="531" font-size="26" fill="#112F44" text-anchor="middle" font-weight="700">天空星   GD32</text>
+<text x="202" y="654" font-size="22" fill="#00786E" text-anchor="middle" font-weight="700">板载 KEY   PA0</text>
+<text x="202" y="568" font-size="22" fill="#112F44" text-anchor="middle" font-weight="700">F407VET6-LITE</text>
+<text x="202" y="615" font-size="22" fill="#647984" text-anchor="middle" font-weight="400">2×5 调试排线</text>
+<polyline points="337.000,537.000 491.000,537.000" fill="none" stroke="#00786E" stroke-width="6"/>
+<text x="414" y="522" font-size="18" fill="#647984" text-anchor="middle" font-weight="400">13 路 + 地</text>
+<text x="514" y="545" font-size="21" fill="#112F44" text-anchor="start" font-weight="700">J20   驱动 / 故障 / ARM</text>
+<polyline points="337.000,607.000 491.000,607.000" fill="none" stroke="#2D628F" stroke-width="6"/>
+<text x="414" y="592" font-size="18" fill="#647984" text-anchor="middle" font-weight="400">12 路 + 地</text>
+<text x="514" y="615" font-size="21" fill="#112F44" text-anchor="start" font-weight="700">J21   电流与传感采集</text>
+<text x="515" y="694" font-size="22" fill="#112F44" text-anchor="start" font-weight="400">两组 14 脚接地</text>
+<text x="515" y="734" font-size="22" fill="#AF481D" text-anchor="start" font-weight="700">两个 15 脚留空</text>
+<polyline points="194.000,678.000 194.000,726.000" fill="none" stroke="#2D628F" stroke-width="5"/>
+<text x="68" y="762" font-size="23" fill="#2D628F" text-anchor="start" font-weight="700">DAPLink</text>
+<text x="214" y="722" font-size="19" fill="#2D628F" text-anchor="start" font-weight="400">DIO / CLK / GND</text>
+<text x="214" y="760" font-size="19" fill="#647984" text-anchor="start" font-weight="400">仅示信号</text>
+<text x="1058" y="281" font-size="22" fill="#112F44" text-anchor="end" font-weight="700">U1    J4.1 / .2</text>
+<polyline points="1086.000,263.000 1189.000,263.000" fill="none" stroke="#AF481D" stroke-width="3"/>
+<polyline points="1189.000,263.000 1189.351,258.995 1190.386,255.190 1192.054,251.777 1194.271,248.927 1196.926,246.783 1199.885,245.451 1203.000,245.000 1206.115,245.451 1209.074,246.783 1211.729,248.927 1213.946,251.777 1215.614,255.190 1216.649,258.995 1217.000,263.000 1217.000,263.000 1217.351,258.995 1218.386,255.190 1220.054,251.777 1222.271,248.927 1224.926,246.783 1227.885,245.451 1231.000,245.000 1234.115,245.451 1237.074,246.783 1239.729,248.927 1241.946,251.777 1243.614,255.190 1244.649,258.995 1245.000,263.000 1245.000,263.000 1245.351,258.995 1246.386,255.190 1248.054,251.777 1250.271,248.927 1252.926,246.783 1255.885,245.451 1259.000,245.000 1262.115,245.451 1265.074,246.783 1267.729,248.927 1269.946,251.777 1271.614,255.190 1272.649,258.995 1273.000,263.000 1273.000,263.000 1273.351,258.995 1274.386,255.190 1276.054,251.777 1278.271,248.927 1280.926,246.783 1283.885,245.451 1287.000,245.000 1290.115,245.451 1293.074,246.783 1295.729,248.927 1297.946,251.777 1299.614,255.190 1300.649,258.995 1301.000,263.000" fill="none" stroke="#AF481D" stroke-width="3.5"/>
+<polyline points="1301.000,263.000 1322.000,263.000 1322.000,283.000 1086.000,283.000" fill="none" stroke="#AF481D" stroke-width="3"/>
+<text x="1348" y="280" font-size="22" fill="#AF481D" text-anchor="start" font-weight="700">左上绕组 L1</text>
+<text x="1058" y="336" font-size="22" fill="#112F44" text-anchor="end" font-weight="700">U2    J5.1 / .2</text>
+<polyline points="1086.000,318.000 1189.000,318.000" fill="none" stroke="#AF481D" stroke-width="3"/>
+<polyline points="1189.000,318.000 1189.351,313.995 1190.386,310.190 1192.054,306.777 1194.271,303.927 1196.926,301.783 1199.885,300.451 1203.000,300.000 1206.115,300.451 1209.074,301.783 1211.729,303.927 1213.946,306.777 1215.614,310.190 1216.649,313.995 1217.000,318.000 1217.000,318.000 1217.351,313.995 1218.386,310.190 1220.054,306.777 1222.271,303.927 1224.926,301.783 1227.885,300.451 1231.000,300.000 1234.115,300.451 1237.074,301.783 1239.729,303.927 1241.946,306.777 1243.614,310.190 1244.649,313.995 1245.000,318.000 1245.000,318.000 1245.351,313.995 1246.386,310.190 1248.054,306.777 1250.271,303.927 1252.926,301.783 1255.885,300.451 1259.000,300.000 1262.115,300.451 1265.074,301.783 1267.729,303.927 1269.946,306.777 1271.614,310.190 1272.649,313.995 1273.000,318.000 1273.000,318.000 1273.351,313.995 1274.386,310.190 1276.054,306.777 1278.271,303.927 1280.926,301.783 1283.885,300.451 1287.000,300.000 1290.115,300.451 1293.074,301.783 1295.729,303.927 1297.946,306.777 1299.614,310.190 1300.649,313.995 1301.000,318.000" fill="none" stroke="#AF481D" stroke-width="3.5"/>
+<polyline points="1301.000,318.000 1322.000,318.000 1322.000,338.000 1086.000,338.000" fill="none" stroke="#AF481D" stroke-width="3"/>
+<text x="1348" y="335" font-size="22" fill="#AF481D" text-anchor="start" font-weight="700">右上绕组 L2</text>
+<text x="1058" y="391" font-size="22" fill="#112F44" text-anchor="end" font-weight="700">U3    J6.1 / .2</text>
+<polyline points="1086.000,373.000 1189.000,373.000" fill="none" stroke="#AF481D" stroke-width="3"/>
+<polyline points="1189.000,373.000 1189.351,368.995 1190.386,365.190 1192.054,361.777 1194.271,358.927 1196.926,356.783 1199.885,355.451 1203.000,355.000 1206.115,355.451 1209.074,356.783 1211.729,358.927 1213.946,361.777 1215.614,365.190 1216.649,368.995 1217.000,373.000 1217.000,373.000 1217.351,368.995 1218.386,365.190 1220.054,361.777 1222.271,358.927 1224.926,356.783 1227.885,355.451 1231.000,355.000 1234.115,355.451 1237.074,356.783 1239.729,358.927 1241.946,361.777 1243.614,365.190 1244.649,368.995 1245.000,373.000 1245.000,373.000 1245.351,368.995 1246.386,365.190 1248.054,361.777 1250.271,358.927 1252.926,356.783 1255.885,355.451 1259.000,355.000 1262.115,355.451 1265.074,356.783 1267.729,358.927 1269.946,361.777 1271.614,365.190 1272.649,368.995 1273.000,373.000 1273.000,373.000 1273.351,368.995 1274.386,365.190 1276.054,361.777 1278.271,358.927 1280.926,356.783 1283.885,355.451 1287.000,355.000 1290.115,355.451 1293.074,356.783 1295.729,358.927 1297.946,361.777 1299.614,365.190 1300.649,368.995 1301.000,373.000" fill="none" stroke="#AF481D" stroke-width="3.5"/>
+<polyline points="1301.000,373.000 1322.000,373.000 1322.000,393.000 1086.000,393.000" fill="none" stroke="#AF481D" stroke-width="3"/>
+<text x="1348" y="390" font-size="22" fill="#AF481D" text-anchor="start" font-weight="700">右下绕组 L3</text>
+<text x="1058" y="446" font-size="22" fill="#112F44" text-anchor="end" font-weight="700">U4    J7.1 / .2</text>
+<polyline points="1086.000,428.000 1189.000,428.000" fill="none" stroke="#AF481D" stroke-width="3"/>
+<polyline points="1189.000,428.000 1189.351,423.995 1190.386,420.190 1192.054,416.777 1194.271,413.927 1196.926,411.783 1199.885,410.451 1203.000,410.000 1206.115,410.451 1209.074,411.783 1211.729,413.927 1213.946,416.777 1215.614,420.190 1216.649,423.995 1217.000,428.000 1217.000,428.000 1217.351,423.995 1218.386,420.190 1220.054,416.777 1222.271,413.927 1224.926,411.783 1227.885,410.451 1231.000,410.000 1234.115,410.451 1237.074,411.783 1239.729,413.927 1241.946,416.777 1243.614,420.190 1244.649,423.995 1245.000,428.000 1245.000,428.000 1245.351,423.995 1246.386,420.190 1248.054,416.777 1250.271,413.927 1252.926,411.783 1255.885,410.451 1259.000,410.000 1262.115,410.451 1265.074,411.783 1267.729,413.927 1269.946,416.777 1271.614,420.190 1272.649,423.995 1273.000,428.000 1273.000,428.000 1273.351,423.995 1274.386,420.190 1276.054,416.777 1278.271,413.927 1280.926,411.783 1283.885,410.451 1287.000,410.000 1290.115,410.451 1293.074,411.783 1295.729,413.927 1297.946,416.777 1299.614,420.190 1300.649,423.995 1301.000,428.000" fill="none" stroke="#AF481D" stroke-width="3.5"/>
+<polyline points="1301.000,428.000 1322.000,428.000 1322.000,448.000 1086.000,448.000" fill="none" stroke="#AF481D" stroke-width="3"/>
+<text x="1348" y="445" font-size="22" fill="#AF481D" text-anchor="start" font-weight="700">左下绕组 L4</text>
+<text x="1058" y="513" font-size="21" fill="#112F44" text-anchor="end" font-weight="700">J30    1 / 2 / 3</text>
+<polyline points="1086.000,496.000 1221.000,496.000" fill="none" stroke="#00786E" stroke-width="2.5"/>
+<polyline points="1086.000,506.000 1221.000,506.000" fill="none" stroke="#2D628F" stroke-width="2.5"/>
+<polyline points="1086.000,516.000 1221.000,516.000" fill="none" stroke="#647984" stroke-width="2.5"/>
+<text x="1238" y="513" font-size="22" fill="#2D628F" text-anchor="start" font-weight="700">X 霍尔   1 / 3 / 2</text>
+<text x="1058" y="570" font-size="21" fill="#112F44" text-anchor="end" font-weight="700">J31    1 / 2 / 3</text>
+<polyline points="1086.000,553.000 1221.000,553.000" fill="none" stroke="#00786E" stroke-width="2.5"/>
+<polyline points="1086.000,563.000 1221.000,563.000" fill="none" stroke="#2D628F" stroke-width="2.5"/>
+<polyline points="1086.000,573.000 1221.000,573.000" fill="none" stroke="#647984" stroke-width="2.5"/>
+<text x="1238" y="570" font-size="22" fill="#2D628F" text-anchor="start" font-weight="700">Y 霍尔   1 / 3 / 2</text>
+<text x="1058" y="627" font-size="21" fill="#112F44" text-anchor="end" font-weight="700">J32    1 / 2 / 3</text>
+<polyline points="1086.000,610.000 1221.000,610.000" fill="none" stroke="#00786E" stroke-width="2.5"/>
+<polyline points="1086.000,620.000 1221.000,620.000" fill="none" stroke="#2D628F" stroke-width="2.5"/>
+<polyline points="1086.000,630.000 1221.000,630.000" fill="none" stroke="#647984" stroke-width="2.5"/>
+<text x="1238" y="627" font-size="22" fill="#2D628F" text-anchor="start" font-weight="700">Z 霍尔   1 / 3 / 2</text>
+<text x="1058" y="687" font-size="21" fill="#647984" text-anchor="end" font-weight="700">J33   预留</text>
+<text x="1140" y="687" font-size="22" fill="#647984" text-anchor="start" font-weight="700">×   J33 和 J21.8 均留空</text>
+<text x="1058" y="746" font-size="21" fill="#112F44" text-anchor="end" font-weight="700">J40～J43</text>
+<polyline points="1086.000,739.000 1221.000,739.000" fill="none" stroke="#2D628F" stroke-width="5"/>
+<text x="1238" y="746" font-size="22" fill="#2D628F" text-anchor="start" font-weight="700">4 对线接对应 NTC</text>
+<text x="62" y="855" font-size="24" fill="#112F44" text-anchor="start" font-weight="400">板载 KEY 由 PA0 读取。PE7 接 J20.13 控制四路驱动。断电后安装 J3 短接帽。</text>
+</svg>

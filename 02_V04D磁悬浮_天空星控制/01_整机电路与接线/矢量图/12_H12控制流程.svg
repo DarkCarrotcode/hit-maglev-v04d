@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1565" height="440" viewBox="0 0 1565 440" font-family="Microsoft YaHei, sans-serif" stroke-linejoin="round" stroke-linecap="round"><rect width="100%" height="100%" fill="white"/>
+<rect x="5" y="6" width="444" height="118" fill="#F1F6FB" stroke="#2D628F" stroke-width="2.5"/>
+<text x="27" y="54" font-size="34" fill="#2D628F" text-anchor="start" font-weight="700">板载 KEY · PA0</text>
+<text x="27" y="97" font-size="26" fill="#112F44" text-anchor="start" font-weight="400">本地按键确认与停机</text>
+<rect x="560" y="6" width="444" height="118" fill="#F1F6FB" stroke="#2D628F" stroke-width="2.5"/>
+<text x="582" y="54" font-size="34" fill="#2D628F" text-anchor="start" font-weight="700">H12 状态判断</text>
+<text x="582" y="97" font-size="26" fill="#112F44" text-anchor="start" font-weight="400">核对位置、母线及故障输入</text>
+<rect x="1115" y="6" width="444" height="118" fill="#F1F6FB" stroke="#2D628F" stroke-width="2.5"/>
+<text x="1137" y="54" font-size="34" fill="#2D628F" text-anchor="start" font-weight="700">总使能 · PE7</text>
+<text x="1137" y="97" font-size="26" fill="#112F44" text-anchor="start" font-weight="400">J20.13 经 J3 控制四路全桥</text>
+<rect x="5" y="228" width="444" height="118" fill="#EDF6F5" stroke="#00786E" stroke-width="2.5"/>
+<text x="27" y="276" font-size="34" fill="#00786E" text-anchor="start" font-weight="700">霍尔与电流采集</text>
+<text x="27" y="319" font-size="26" fill="#112F44" text-anchor="start" font-weight="400">滤波并估算横向偏差</text>
+<rect x="560" y="228" width="444" height="118" fill="#EDF6F5" stroke="#00786E" stroke-width="2.5"/>
+<text x="582" y="276" font-size="34" fill="#00786E" text-anchor="start" font-weight="700">位置环 · 1 kHz</text>
+<text x="582" y="319" font-size="26" fill="#112F44" text-anchor="start" font-weight="400">PD 运算与对角线分配</text>
+<rect x="1115" y="228" width="444" height="118" fill="#EDF6F5" stroke="#00786E" stroke-width="2.5"/>
+<text x="1137" y="276" font-size="34" fill="#00786E" text-anchor="start" font-weight="700">四路分时驱动</text>
+<text x="1137" y="319" font-size="26" fill="#112F44" text-anchor="start" font-weight="400">28 µs 单脉冲与电流采样</text>
+<polyline points="449.000,65.000 560.000,65.000" fill="none" stroke="#2D628F" stroke-width="4"/>
+<polyline points="560.000,65.000 547.212,72.840" fill="none" stroke="#2D628F" stroke-width="4"/>
+<polyline points="560.000,65.000 547.212,57.160" fill="none" stroke="#2D628F" stroke-width="4"/>
+<polyline points="1004.000,65.000 1115.000,65.000" fill="none" stroke="#2D628F" stroke-width="4"/>
+<polyline points="1115.000,65.000 1102.212,72.840" fill="none" stroke="#2D628F" stroke-width="4"/>
+<polyline points="1115.000,65.000 1102.212,57.160" fill="none" stroke="#2D628F" stroke-width="4"/>
+<polyline points="449.000,287.000 560.000,287.000" fill="none" stroke="#00786E" stroke-width="4"/>
+<polyline points="560.000,287.000 547.212,294.840" fill="none" stroke="#00786E" stroke-width="4"/>
+<polyline points="560.000,287.000 547.212,279.160" fill="none" stroke="#00786E" stroke-width="4"/>
+<polyline points="1004.000,287.000 1115.000,287.000" fill="none" stroke="#00786E" stroke-width="4"/>
+<polyline points="1115.000,287.000 1102.212,294.840" fill="none" stroke="#00786E" stroke-width="4"/>
+<polyline points="1115.000,287.000 1102.212,279.160" fill="none" stroke="#00786E" stroke-width="4"/>
+<polyline points="782.000,124.000 782.000,228.000" fill="none" stroke="#2D628F" stroke-width="4"/>
+<polyline points="782.000,228.000 774.160,215.212" fill="none" stroke="#2D628F" stroke-width="4"/>
+<polyline points="782.000,228.000 789.840,215.212" fill="none" stroke="#2D628F" stroke-width="4"/>
+<text x="799" y="185" font-size="25" fill="#2D628F" text-anchor="start" font-weight="700">工作区判断</text>
+<polyline points="1337.000,124.000 1337.000,228.000" fill="none" stroke="#2D628F" stroke-width="4"/>
+<polyline points="1337.000,228.000 1329.160,215.212" fill="none" stroke="#2D628F" stroke-width="4"/>
+<polyline points="1337.000,228.000 1344.840,215.212" fill="none" stroke="#2D628F" stroke-width="4"/>
+<text x="1354" y="185" font-size="25" fill="#2D628F" text-anchor="start" font-weight="700">使能</text>
+<polyline points="1337.000,346.000 1337.000,416.000 227.000,416.000" fill="none" stroke="#00786E" stroke-width="4"/>
+<polyline points="227.000,416.000 227.000,346.000" fill="none" stroke="#00786E" stroke-width="4"/>
+<polyline points="227.000,346.000 234.840,358.788" fill="none" stroke="#00786E" stroke-width="4"/>
+<polyline points="227.000,346.000 219.160,358.788" fill="none" stroke="#00786E" stroke-width="4"/>
+<text x="779" y="403" font-size="26" fill="#00786E" text-anchor="middle" font-weight="700">浮子位移与绕组电流反馈</text>
+</svg>

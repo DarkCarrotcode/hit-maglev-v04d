@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" font-family="Microsoft YaHei, sans-serif" stroke-linejoin="round" stroke-linecap="round"><rect width="100%" height="100%" fill="white"/>
+<text x="60" y="74" font-size="49" fill="#112F44" text-anchor="start" font-weight="700">功率电源与逻辑电源</text>
+<text x="1537" y="69" font-size="23" fill="#00786E" text-anchor="end" font-weight="700">V04D   /   02</text>
+<text x="62" y="129" font-size="26" fill="#647984" text-anchor="start" font-weight="400">J1 经串联二极管供给四个 H 桥。J2 单独为霍尔、分压基准和上拉电阻提供 3.30 V。</text>
+<text x="68" y="235" font-size="25" fill="#AF481D" text-anchor="start" font-weight="700">J1.1   +12 V</text>
+<polyline points="240.000,227.000 358.000,227.000" fill="none" stroke="#AF481D" stroke-width="3"/>
+<circle cx="240" cy="227" r="5" fill="#FFFFFF" stroke="#AF481D" stroke-width="2"/>
+<polyline points="358.000,208.000 358.000,246.000 395.000,227.000 358.000,208.000" fill="none" stroke="#AF481D" stroke-width="3"/>
+<polyline points="395.000,205.000 395.000,249.000" fill="none" stroke="#AF481D" stroke-width="3"/>
+<polyline points="395.000,227.000 1523.000,227.000" fill="none" stroke="#AF481D" stroke-width="3"/>
+<text x="376" y="190" font-size="22" fill="#112F44" text-anchor="middle" font-weight="400">D1  SS54</text>
+<text x="405" y="211" font-size="18" fill="#AF481D" text-anchor="start" font-weight="400">K</text>
+<text x="1174" y="213" font-size="24" fill="#AF481D" text-anchor="start" font-weight="700">VM 接四路驱动的 11 脚</text>
+<polyline points="525.000,227.000 525.000,306.000" fill="none" stroke="#00786E" stroke-width="3"/>
+<circle cx="525" cy="227" r="5" fill="#AF481D" stroke="#AF481D" stroke-width="2"/>
+<polyline points="504.000,299.000 504.000,306.000 546.000,306.000 546.000,313.000" fill="none" stroke="#112F44" stroke-width="3"/>
+<polyline points="508.000,340.000 542.000,340.000 525.000,306.000 508.000,340.000" fill="none" stroke="#112F44" stroke-width="3"/>
+<polyline points="525.000,340.000 525.000,416.000" fill="none" stroke="#00786E" stroke-width="3"/>
+<text x="557" y="331" font-size="22" fill="#112F44" text-anchor="start" font-weight="400">D2  SMBJ15A</text>
+<text x="477" y="308" font-size="18" fill="#AF481D" text-anchor="start" font-weight="400">K</text>
+<polyline points="778.000,227.000 778.000,315.500" fill="none" stroke="#00786E" stroke-width="3"/>
+<polyline points="778.000,327.500 778.000,416.000" fill="none" stroke="#00786E" stroke-width="3"/>
+<polyline points="761.000,315.500 795.000,315.500" fill="none" stroke="#112F44" stroke-width="3"/>
+<polyline points="761.000,327.500 795.000,327.500" fill="none" stroke="#112F44" stroke-width="3"/>
+<text x="755" y="307.5" font-size="21" fill="#AF481D" text-anchor="middle" font-weight="700">+</text>
+<text x="802" y="328.5" font-size="22" fill="#112F44" text-anchor="start" font-weight="400">C1  470 µF / 35 V</text>
+<circle cx="778" cy="227" r="5" fill="#AF481D" stroke="#AF481D" stroke-width="2"/>
+<polyline points="240.000,416.000 778.000,416.000" fill="none" stroke="#647984" stroke-width="3"/>
+<circle cx="240" cy="416" r="5" fill="#FFFFFF" stroke="#647984" stroke-width="2"/>
+<circle cx="525" cy="416" r="5" fill="#647984" stroke="#647984" stroke-width="2"/>
+<polyline points="525.000,416.000 525.000,427.000" fill="none" stroke="#647984" stroke-width="3"/>
+<polyline points="510.000,427.000 540.000,427.000" fill="none" stroke="#647984" stroke-width="2.5"/>
+<polyline points="515.000,433.000 535.000,433.000" fill="none" stroke="#647984" stroke-width="2.5"/>
+<polyline points="520.000,439.000 530.000,439.000" fill="none" stroke="#647984" stroke-width="2.5"/>
+<text x="68" y="424" font-size="24" fill="#112F44" text-anchor="start" font-weight="400">J1.2   GND</text>
+<circle cx="1083" cy="227" r="5" fill="#AF481D" stroke="#AF481D" stroke-width="2"/>
+<polyline points="1083.000,227.000 1083.000,283.500" fill="none" stroke="#00786E" stroke-width="3"/>
+<rect x="1073" y="283.5" width="20" height="56" fill="#FFFFFF" stroke="#112F44" stroke-width="2"/>
+<polyline points="1083.000,339.500 1083.000,396.000" fill="none" stroke="#00786E" stroke-width="3"/>
+<text x="1105" y="318.5" font-size="22" fill="#112F44" text-anchor="start" font-weight="400">R5  100 kΩ</text>
+<polyline points="1083.000,396.000 1083.000,447.500" fill="none" stroke="#00786E" stroke-width="3"/>
+<rect x="1073" y="447.5" width="20" height="56" fill="#FFFFFF" stroke="#112F44" stroke-width="2"/>
+<polyline points="1083.000,503.500 1083.000,555.000" fill="none" stroke="#00786E" stroke-width="3"/>
+<text x="1105" y="482.5" font-size="22" fill="#112F44" text-anchor="start" font-weight="400">R6  10 kΩ</text>
+<circle cx="1083" cy="396" r="5" fill="#00786E" stroke="#00786E" stroke-width="2"/>
+<polyline points="1083.000,396.000 1523.000,396.000" fill="none" stroke="#2D628F" stroke-width="3"/>
+<circle cx="1523" cy="396" r="5" fill="#FFFFFF" stroke="#2D628F" stroke-width="2"/>
+<text x="1523" y="377" font-size="24" fill="#2D628F" text-anchor="end" font-weight="700">J21.13   PB1</text>
+<text x="1523" y="430" font-size="23" fill="#2D628F" text-anchor="end" font-weight="400">VM_ADC</text>
+<circle cx="1318" cy="396" r="5" fill="#2D628F" stroke="#2D628F" stroke-width="2"/>
+<polyline points="1318.000,396.000 1318.000,469.500" fill="none" stroke="#00786E" stroke-width="3"/>
+<polyline points="1318.000,481.500 1318.000,555.000" fill="none" stroke="#00786E" stroke-width="3"/>
+<polyline points="1301.000,469.500 1335.000,469.500" fill="none" stroke="#112F44" stroke-width="3"/>
+<polyline points="1301.000,481.500 1335.000,481.500" fill="none" stroke="#112F44" stroke-width="3"/>
+<text x="1346" y="482.5" font-size="22" fill="#112F44" text-anchor="start" font-weight="400">C4  10 nF</text>
+<polyline points="1318.000,555.000 1318.000,566.000" fill="none" stroke="#647984" stroke-width="3"/>
+<polyline points="1303.000,566.000 1333.000,566.000" fill="none" stroke="#647984" stroke-width="2.5"/>
+<polyline points="1308.000,572.000 1328.000,572.000" fill="none" stroke="#647984" stroke-width="2.5"/>
+<polyline points="1313.000,578.000 1323.000,578.000" fill="none" stroke="#647984" stroke-width="2.5"/>
+<polyline points="1083.000,555.000 1083.000,566.000" fill="none" stroke="#647984" stroke-width="3"/>
+<polyline points="1068.000,566.000 1098.000,566.000" fill="none" stroke="#647984" stroke-width="2.5"/>
+<polyline points="1073.000,572.000 1093.000,572.000" fill="none" stroke="#647984" stroke-width="2.5"/>
+<polyline points="1078.000,578.000 1088.000,578.000" fill="none" stroke="#647984" stroke-width="2.5"/>
+<text x="68" y="576" font-size="24" fill="#00786E" text-anchor="start" font-weight="700">J2.1   3.30 V</text>
+<circle cx="240" cy="568" r="5" fill="#FFFFFF" stroke="#00786E" stroke-width="2"/>
+<polyline points="240.000,568.000 880.000,568.000" fill="none" stroke="#00786E" stroke-width="3"/>
+<circle cx="525" cy="568" r="5" fill="#00786E" stroke="#00786E" stroke-width="2"/>
+<polyline points="525.000,568.000 525.000,630.500" fill="none" stroke="#00786E" stroke-width="3"/>
+<polyline points="525.000,642.500 525.000,705.000" fill="none" stroke="#00786E" stroke-width="3"/>
+<polyline points="508.000,630.500 542.000,630.500" fill="none" stroke="#112F44" stroke-width="3"/>
+<polyline points="508.000,642.500 542.000,642.500" fill="none" stroke="#112F44" stroke-width="3"/>
+<text x="550" y="643.5" font-size="22" fill="#112F44" text-anchor="start" font-weight="400">C2  10 µF</text>
+<text x="888" y="576" font-size="24" fill="#00786E" text-anchor="start" font-weight="700">3V3</text>
+<text x="68" y="713" font-size="24" fill="#112F44" text-anchor="start" font-weight="400">J2.2   GND</text>
+<polyline points="240.000,705.000 525.000,705.000" fill="none" stroke="#647984" stroke-width="3"/>
+<circle cx="240" cy="705" r="5" fill="#FFFFFF" stroke="#647984" stroke-width="2"/>
+<polyline points="525.000,705.000 525.000,716.000" fill="none" stroke="#647984" stroke-width="3"/>
+<polyline points="510.000,716.000 540.000,716.000" fill="none" stroke="#647984" stroke-width="2.5"/>
+<polyline points="515.000,722.000 535.000,722.000" fill="none" stroke="#647984" stroke-width="2.5"/>
+<polyline points="520.000,728.000 530.000,728.000" fill="none" stroke="#647984" stroke-width="2.5"/>
+<text x="1028" y="667" font-size="30" fill="#2D628F" text-anchor="start" font-weight="700">V(PB1) = VM / 11</text>
+<text x="1028" y="715" font-size="24" fill="#647984" text-anchor="start" font-weight="400">VM 为 D1 阴极对地电压。</text>
+<text x="62" y="855" font-size="24" fill="#112F44" text-anchor="start" font-weight="400">若 VM 实测为 11.50 V，PB1 应约为 1.045 V。J21.13 只接分压采样，严禁接入 12 V。</text>
+</svg>

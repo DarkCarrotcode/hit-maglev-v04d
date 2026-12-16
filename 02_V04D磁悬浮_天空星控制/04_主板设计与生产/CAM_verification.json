@@ -1,0 +1,24 @@
+{
+  "copper_shorts": [],
+  "broken_nets": {},
+  "pin7_top_gap_mm": {
+    "U1.7": 0.19998,
+    "U2.7": 0.19998,
+    "U3.7": 0.19998,
+    "U4.7": 0.19998
+  },
+  "pin7_contact_area_mm2": 0.675,
+  "pcb_schematic_pin_agreements": 270,
+  "BOM_CPL_agreements": 89,
+  "board_nets": 69,
+  "plated_holes": 277,
+  "modified_fabrication_layers": [
+    "Gerber_TopLayer.GTL",
+    "Gerber_TopSilkscreenLayer.GTO",
+    "Gerber_InnerLayer1.G1"
+  ],
+  "mounting": {
+    "THT": 22,
+    "SMT": 67
+  }
+}

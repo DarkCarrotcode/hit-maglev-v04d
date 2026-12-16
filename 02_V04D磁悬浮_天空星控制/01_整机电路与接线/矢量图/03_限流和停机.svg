@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" font-family="Microsoft YaHei, sans-serif" stroke-linejoin="round" stroke-linecap="round"><rect width="100%" height="100%" fill="white"/>
+<text x="60" y="74" font-size="49" fill="#112F44" text-anchor="start" font-weight="700">四路限流基准与主控使能</text>
+<text x="1537" y="69" font-size="23" fill="#00786E" text-anchor="end" font-weight="700">V04D   /   03</text>
+<text x="62" y="129" font-size="26" fill="#647984" text-anchor="start" font-weight="400">J3 短接后，PE7 经 R1 控制四个 nSLEEP。R2 将使能端下拉至地。</text>
+<text x="68" y="224" font-size="26" fill="#00786E" text-anchor="start" font-weight="700">3V3</text>
+<polyline points="153.000,215.000 221.000,215.000" fill="none" stroke="#00786E" stroke-width="3"/>
+<polyline points="221.000,215.000 324.000,215.000" fill="none" stroke="#00786E" stroke-width="3"/>
+<rect x="324.0" y="205" width="66" height="20" fill="#FFFFFF" stroke="#112F44" stroke-width="2"/>
+<polyline points="390.000,215.000 493.000,215.000" fill="none" stroke="#00786E" stroke-width="3"/>
+<text x="357.0" y="266" font-size="22" fill="#112F44" text-anchor="middle" font-weight="400">R3  10 kΩ</text>
+<polyline points="493.000,215.000 1065.000,215.000" fill="none" stroke="#00786E" stroke-width="3"/>
+<circle cx="514" cy="215" r="5" fill="#00786E" stroke="#00786E" stroke-width="2"/>
+<circle cx="786" cy="215" r="5" fill="#00786E" stroke="#00786E" stroke-width="2"/>
+<polyline points="514.000,215.000 514.000,273.000" fill="none" stroke="#00786E" stroke-width="3"/>
+<rect x="504" y="273.0" width="20" height="56" fill="#FFFFFF" stroke="#112F44" stroke-width="2"/>
+<polyline points="514.000,329.000 514.000,387.000" fill="none" stroke="#00786E" stroke-width="3"/>
+<text x="536" y="308.0" font-size="22" fill="#112F44" text-anchor="start" font-weight="400">R4  1 kΩ</text>
+<polyline points="514.000,387.000 514.000,398.000" fill="none" stroke="#647984" stroke-width="3"/>
+<polyline points="499.000,398.000 529.000,398.000" fill="none" stroke="#647984" stroke-width="2.5"/>
+<polyline points="504.000,404.000 524.000,404.000" fill="none" stroke="#647984" stroke-width="2.5"/>
+<polyline points="509.000,410.000 519.000,410.000" fill="none" stroke="#647984" stroke-width="2.5"/>
+<polyline points="786.000,215.000 786.000,295.000" fill="none" stroke="#00786E" stroke-width="3"/>
+<polyline points="786.000,307.000 786.000,387.000" fill="none" stroke="#00786E" stroke-width="3"/>
+<polyline points="769.000,295.000 803.000,295.000" fill="none" stroke="#112F44" stroke-width="3"/>
+<polyline points="769.000,307.000 803.000,307.000" fill="none" stroke="#112F44" stroke-width="3"/>
+<text x="806" y="308.0" font-size="22" fill="#112F44" text-anchor="start" font-weight="400">C3  100 nF</text>
+<polyline points="786.000,387.000 786.000,398.000" fill="none" stroke="#647984" stroke-width="3"/>
+<polyline points="771.000,398.000 801.000,398.000" fill="none" stroke="#647984" stroke-width="2.5"/>
+<polyline points="776.000,404.000 796.000,404.000" fill="none" stroke="#647984" stroke-width="2.5"/>
+<polyline points="781.000,410.000 791.000,410.000" fill="none" stroke="#647984" stroke-width="2.5"/>
+<circle cx="1065" cy="215" r="5" fill="#FFFFFF" stroke="#00786E" stroke-width="2"/>
+<text x="1088" y="224" font-size="26" fill="#00786E" text-anchor="start" font-weight="700">VREF   U1～U4 的 5 脚</text>
+<text x="1088" y="295" font-size="25" fill="#112F44" text-anchor="start" font-weight="400">3.30 V × 1 / 11 = 0.300 V</text>
+<text x="1088" y="343" font-size="23" fill="#647984" text-anchor="start" font-weight="400">四路共用同一个参考电压。</text>
+<text x="68" y="530" font-size="26" fill="#2D628F" text-anchor="start" font-weight="700">PE7</text>
+<polyline points="148.000,521.000 413.000,521.000" fill="none" stroke="#2D628F" stroke-width="3"/>
+<text x="158" y="497" font-size="23" fill="#2D628F" text-anchor="start" font-weight="400">J20.13   MCU_ARM</text>
+<circle cx="413" cy="521" r="5" fill="#FFFFFF" stroke="#00786E" stroke-width="2"/>
+<circle cx="562" cy="521" r="5" fill="#FFFFFF" stroke="#00786E" stroke-width="2"/>
+<polyline points="413.000,521.000 562.000,521.000" fill="none" stroke="#AF481D" stroke-width="4"/>
+<text x="488" y="482" font-size="23" fill="#AF481D" text-anchor="middle" font-weight="700">短接帽</text>
+<text x="413" y="562" font-size="21" fill="#112F44" text-anchor="middle" font-weight="400">J3.1</text>
+<text x="562" y="562" font-size="21" fill="#112F44" text-anchor="middle" font-weight="400">J3.2</text>
+<polyline points="562.000,521.000 685.000,521.000" fill="none" stroke="#00786E" stroke-width="3"/>
+<rect x="685.0" y="511" width="66" height="20" fill="#FFFFFF" stroke="#112F44" stroke-width="2"/>
+<polyline points="751.000,521.000 874.000,521.000" fill="none" stroke="#00786E" stroke-width="3"/>
+<text x="718.0" y="499" font-size="22" fill="#112F44" text-anchor="middle" font-weight="400">R1  1 kΩ</text>
+<polyline points="874.000,521.000 1066.000,521.000" fill="none" stroke="#00786E" stroke-width="3"/>
+<circle cx="931" cy="521" r="5" fill="#00786E" stroke="#00786E" stroke-width="2"/>
+<polyline points="931.000,521.000 931.000,575.000" fill="none" stroke="#00786E" stroke-width="3"/>
+<rect x="921" y="575.0" width="20" height="56" fill="#FFFFFF" stroke="#112F44" stroke-width="2"/>
+<polyline points="931.000,631.000 931.000,685.000" fill="none" stroke="#00786E" stroke-width="3"/>
+<text x="953" y="610.0" font-size="22" fill="#112F44" text-anchor="start" font-weight="400">R2  10 kΩ</text>
+<polyline points="931.000,685.000 931.000,696.000" fill="none" stroke="#647984" stroke-width="3"/>
+<polyline points="916.000,696.000 946.000,696.000" fill="none" stroke="#647984" stroke-width="2.5"/>
+<polyline points="921.000,702.000 941.000,702.000" fill="none" stroke="#647984" stroke-width="2.5"/>
+<polyline points="926.000,708.000 936.000,708.000" fill="none" stroke="#647984" stroke-width="2.5"/>
+<text x="1088" y="530" font-size="26" fill="#00786E" text-anchor="start" font-weight="700">ENABLE   U1～U4 的 3 脚</text>
+<circle cx="1066" cy="521" r="5" fill="#FFFFFF" stroke="#00786E" stroke-width="2"/>
+<text x="1088" y="599" font-size="23" fill="#647984" text-anchor="start" font-weight="400">PE7 低电平关闭四路驱动。</text>
+<text x="1088" y="644" font-size="23" fill="#AF481D" text-anchor="start" font-weight="700">关闭驱动后，母线仍带电。</text>
+<text x="68" y="699" font-size="25" fill="#112F44" text-anchor="start" font-weight="700">J3.1 与 J3.2 在断电时短接，PE7 通过 J20.13 控制总使能。</text>
+<text x="62" y="855" font-size="24" fill="#112F44" text-anchor="start" font-weight="400">驱动 16 脚接 3V3，选择双输入 PWM。7 脚悬空，选择固定关断时间斩波和过流锁停。</text>
+</svg>
